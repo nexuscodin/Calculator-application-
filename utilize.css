@@ -1,0 +1,23 @@
+
+
+.mx-auto{
+    margin: auto;
+}
+
+.m-w-30{
+max-width:300px;
+
+}
+
+
+.flex {
+    display: flex;
+}
+
+.flex-col{
+    flex-direction: column;
+}
+
+.items-center{
+    align-items: center;
+}
